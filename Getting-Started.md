@@ -6,7 +6,7 @@ Load up a database for LS to access by navigating to Lockstep -> Database in the
 
 <img src= "http://imgur.com/4QRzdcY.png" width = 500>
 
-Open the Settings tab, click Load, and select the provided Example_Database.
+In the database window, open the Settings tab, click Load, and select the provided Example_Database.
 
 <img src= "http://imgur.com/bwLnqrV.png" width = 500>
 
