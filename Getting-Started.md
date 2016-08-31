@@ -1,7 +1,16 @@
 Start off by opening LockstepFramework/Example/ExampleScene in Unity. 
 
-]![](http://imgur.com/LNQhvzY.png)
+<img src= "http://imgur.com/LNQhvzY.png" width = 500>
 
-Then initialize the database by navigating to Lockstep -> Database in the toolbar. You'll now be able to run the scene and play it like a standard RTS, controlling 2 factions with 100 units each. Drag with left click to select units then right click to command them.
+Load up a database for LS to access by navigating to Lockstep -> Database in the toolbar.
 
-To be expanded on.
+<img src= "http://imgur.com/4QRzdcY.png" width = 500>
+
+Open the Settings tab, click Load, and select the provided Example_Database.
+
+<img src= "http://imgur.com/bwLnqrV.png" width = 500>
+
+You'll now be able to run the scene and play it like a standard RTS, controlling 2 teams. Drag with left click to select units then right click to command them.
+
+<img src= "http://imgur.com/hSw7kVO.png" width = 500>
+
