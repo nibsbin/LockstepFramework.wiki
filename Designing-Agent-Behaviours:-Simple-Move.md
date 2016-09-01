@@ -1,4 +1,4 @@
-Here we'll walk through how to create behaviours and create a movement script.
+Here we'll walk through how to create a movement script behaviour.
 
 Ability is the bread and butter of agents, the equivalent to MonoBehaviour of Unity. Start by creating a script called SimpleMove and inherit from Ability:
 
