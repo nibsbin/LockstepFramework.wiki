@@ -31,7 +31,7 @@ At this point SimpleMove will work. Attach SimpleMove on your TutorialAgent and 
 
 Here's the full SimpleMove script:
 
-using Lockstep;
+    using Lockstep;
 
 	public class SimpleMove : Ability
 	{
