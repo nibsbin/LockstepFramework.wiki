@@ -20,3 +20,7 @@ Visualize is the equivalent of Update in Unity. Use Visualize for handling indet
 ### Deactivate
 
 Deactivate is called at the end of an object's current life. It is called every time an agent is pooled and on several global scripts when the game is ended.
+
+### Execute
+
+Execute is called when a relevant Command can be processed by the script.
