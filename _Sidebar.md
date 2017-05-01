@@ -1,4 +1,4 @@
-[Call Patterns](https://github.com/SnpM/LockstepFramework/wiki/Patterns)
+[Call Patterns](https://github.com/SnpM/LockstepFramework/wiki/Call-Patterns)
 
 [Getting Started](https://github.com/SnpM/LockstepFramework/wiki/Getting-Started)
 
