@@ -4,8 +4,8 @@
 
 [LSAgent Tutorial](https://github.com/SnpM/LockstepFramework/wiki/LSAgent-Tutorial)
 
-[Simple Move Tutorial](https://github.com/SnpM/LockstepFramework/wiki/Agent-Behaviours:-Simple-Move)
+[Agent Behaviors: Simple Move](https://github.com/SnpM/LockstepFramework/wiki/Agent-Behaviours:-Simple-Move)
 
-[Handling Player Input](https://github.com/SnpM/LockstepFramework/wiki/Agent-Behaviours:-Player-Input)
+[Agent Behaviors: Player Input](https://github.com/SnpM/LockstepFramework/wiki/Agent-Behaviours:-Player-Input)
 
 
