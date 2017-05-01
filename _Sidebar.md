@@ -1,7 +1,11 @@
 [Call Patterns](https://github.com/SnpM/LockstepFramework/wiki/Call-Patterns)
+
 [Getting Started](https://github.com/SnpM/LockstepFramework/wiki/Getting-Started)
+
 [LSAgent Tutorial](https://github.com/SnpM/LockstepFramework/wiki/LSAgent-Tutorial)
+
 [Agent Behaviors: Simple Move](https://github.com/SnpM/LockstepFramework/wiki/Agent-Behaviours:-Simple-Move)
+
 [Agent Behaviors: Player Input](https://github.com/SnpM/LockstepFramework/wiki/Agent-Behaviours:-Player-Input)
 
 
