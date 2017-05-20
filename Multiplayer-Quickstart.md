@@ -12,4 +12,4 @@ Drag and drop the PhotonNetworkingHelper MonoBehaviour onto the Manager GameObje
 
 Now build your game and run 2 instances of it. For example, run the build and also play in the editor. On one instance, set the Room Size to 2 then click host. On the other instance, hit connect.
 
-The 2 instances should now ge synced and running.
+The 2 instances should now ge synced and playing.
