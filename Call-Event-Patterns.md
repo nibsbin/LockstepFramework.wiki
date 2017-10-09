@@ -33,7 +33,7 @@ ____________________
 Indeterministically called when **the game first starts**. Use this for communicating with systems that don't require determinism like UI and select server communication.
 
 ____________________________
-`Execute()`
+`Execute(Command com)`
 
 Deterministically called **when Commands are received**. Commands are encapsulated data that is deterministically injected into the game. Apply custom logic to them here.
 ________________________
