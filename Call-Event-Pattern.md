@@ -32,12 +32,20 @@ ____________________
 
 Indeterministically called when **the game first starts**. Use this for communicating with systems that don't require determinism like UI and select server communication.
 
+____________________________
+`Execute()`
+
+Deterministically called **when Commands are received**. Commands are encapsulated data that is deterministically injected into the game. Apply custom logic to them here.
 ________________________
 `Simulate()`
 
-Deterministically called **every frame**. With the default framerate, this is called 32 times a second. Use this event for any actions for any continuous logic.
+Deterministically called **every lockstep frame**. With the default framerate, this is called 32 times a second. Use this event for any actions for any continuous logic.
 
+_________________________
+`Visualize()`
+
+Indeterministically called **every Unity Update frame**. Communicate with rendering and other Unity features here.
 ______________________________
 `Deactivate()`
 
-Deterministically called **at the
+Deterministically called **when an object is destroyed or pooled**, i.e. when the game ends or when a unit dies. Use this event for custom logic for dying units or un-allocating/resetting resources when the game ends.
