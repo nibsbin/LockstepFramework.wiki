@@ -6,10 +6,10 @@ Later we'll look at how to implement a custom networking solution. For now we wi
 
 First, download Photon Networking Free from the asset store. Follow its instructions to set up a connection to their relay server.
 
-Now pull PhotonNetworkingHelper (one of my repositories). Add that to your project.
+Now pull [PhotonNetworkingHelper](https://github.com/SnpM/PhotonNetworkHelper). Add that to your project.
 
 Drag and drop the PhotonNetworkingHelper MonoBehaviour onto the Manager GameObject (GO) in the example scene.
 
 Now build your game and run 2 instances of it. For example, run the build and also play in the editor. On one instance, set the Room Size to 2 then click host. On the other instance, hit connect.
 
-The 2 instances should now ge synced and playing.
+The 2 instances should now be synced and playing.
