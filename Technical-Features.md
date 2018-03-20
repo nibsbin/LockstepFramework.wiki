@@ -8,3 +8,4 @@ Jotting down low-level technical achievements in Lockstep Framework.
 * Pooled projectiles, effects, and agents/units.
 * Injection of scene-saved/environment objects into simulation.
 * Deterministic heightmap system.
+* Micro-optimized fixed point math library
