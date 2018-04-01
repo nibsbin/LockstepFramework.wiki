@@ -1,0 +1,8 @@
+ ## Desert RTS
+The Desert RTS Tutorial Series is a tutorial-style project for creating a fun multiplayer RTS. We are creating it as we go so if there are any features you'd like to go over and add, please suggest them!
+
+### [Part 1 -  Intro & Setup](https://www.youtube.com/watch?v=5EbJa_NjdLM&t=29s)
+Introduction to the project and setting it up.
+
+### [Part 2 - Unit spawner with BehaviourHelper]
+Implementing a system that allows players to spawn units at their mouse position in-game.
