@@ -4,5 +4,5 @@ The Desert RTS Tutorial Series is a tutorial-style project for creating a fun mu
 ### [Part 1 -  Intro & Setup](https://www.youtube.com/watch?v=5EbJa_NjdLM&t=29s)
 Introduction to the project and setting it up.
 
-### [Part 2 - Unit spawner with BehaviourHelper]
+### [Part 2 - Unit spawner with BehaviourHelper](https://www.youtube.com/watch?v=ilKE1jwl8X4&feature=youtu.be)
 Implementing a system that allows players to spawn units at their mouse position in-game.
