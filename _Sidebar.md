@@ -10,4 +10,4 @@
 
 [Multiplayer Quickstart](https://github.com/SnpM/LockstepFramework/wiki/Multiplayer-Quickstart)
 
-[Tutorial Series] (https://github.com/SnpM/LockstepFramework/wiki/Tutorial-Series)
+[Tutorial Series!](https://github.com/SnpM/LockstepFramework/wiki/Tutorial-Series)
