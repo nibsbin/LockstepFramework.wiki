@@ -6,3 +6,6 @@ Introduction to the project and setting it up.
 
 ### [Part 2 - Unit spawner with BehaviourHelper](https://www.youtube.com/watch?v=ilKE1jwl8X4&feature=youtu.be)
 Implementing a system that allows players to spawn units at their mouse position in-game.
+
+### [Part 3 - Setup Multiplayer] (https://youtu.be/vHwvBs0oPgU)
+Setting up multiplayer with Photon Unity Networking.
