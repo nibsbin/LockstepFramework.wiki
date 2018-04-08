@@ -9,3 +9,6 @@ Implementing a system that allows players to spawn units at their mouse position
 
 ### [Part 3 - Setup Multiplayer](https://youtu.be/vHwvBs0oPgU)
 Setting up multiplayer with Photon Unity Networking.
+
+### [Part 4 - Heightmap] (https://www.youtube.com/watch?v=arfBxqZkRQA&feature=youtu.be)
+Going over the heightmap system.
