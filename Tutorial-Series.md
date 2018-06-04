@@ -1,4 +1,4 @@
- ## Desert RTS
+## Desert RTS
 The Desert RTS Tutorial Series is a tutorial-style project for creating a fun multiplayer RTS. We are creating it as we go so if there are any features you'd like to go over and add, please suggest them!
 
 ### [Part 1 -  Intro & Setup](https://www.youtube.com/watch?v=5EbJa_NjdLM&t=29s)
@@ -15,3 +15,6 @@ Going over the heightmap system.
 
 ### [Part 5 - Building Unit Spawner](https://www.youtube.com/watch?v=bk76-sqZVb0)
 Spawning units with a buildings.
+
+### [Part 6 - RTS Camera] (https://www.youtube.com/watch?v=Y1WpJfJeEfM)
+Implementing RTS-style camera movement.
