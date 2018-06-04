@@ -16,5 +16,5 @@ Going over the heightmap system.
 ### [Part 5 - Building Unit Spawner](https://www.youtube.com/watch?v=bk76-sqZVb0)
 Spawning units with a buildings.
 
-### [Part 6 - RTS Camera] (https://www.youtube.com/watch?v=Y1WpJfJeEfM)
+### [Part 6 - RTS Camera](https://www.youtube.com/watch?v=Y1WpJfJeEfM)
 Implementing RTS-style camera movement.
