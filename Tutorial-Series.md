@@ -12,3 +12,6 @@ Setting up multiplayer with Photon Unity Networking.
 
 ### [Part 4 - Heightmap](https://www.youtube.com/watch?v=arfBxqZkRQA&feature=youtu.be)
 Going over the heightmap system.
+
+### [Part 5 - Building Unit Spawner](https://www.youtube.com/watch?v=bk76-sqZVb0)
+Spawning units with a buildings.
