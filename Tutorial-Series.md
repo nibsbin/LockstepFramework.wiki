@@ -18,3 +18,17 @@ Spawning units with a buildings.
 
 ### [Part 6 - RTS Camera](https://www.youtube.com/watch?v=Y1WpJfJeEfM)
 Implementing RTS-style camera movement.
+
+### Part 7 - Environment Design; TODO
+Design static obstacles and terrain with the Environment system.
+
+### Part 8.1 - Resource System; TODO
+Track resources for purchasing upgrades and units.
+
+## Part 8.2 - Resource Mining; TODO
+Create resource caches and units that mine them.
+
+## Part 9 - TBD; TODO
+
+## Part 10 - TBD; TODO
+The last video.
