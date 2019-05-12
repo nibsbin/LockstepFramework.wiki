@@ -19,8 +19,9 @@ Spawning units with a buildings.
 ### [Part 6 - RTS Camera](https://www.youtube.com/watch?v=Y1WpJfJeEfM)
 Implementing RTS-style camera movement.
 
-### Part 7 - Environment Design; TODO
-Design static obstacles and terrain with the Environment system.
+### [Part 7 - Environment Design](https://youtu.be/Fsz5SqQ6QSk)
+Design scene obstacles with the Environment system.
+_Note: Also includes update for Unity 2019.1.1f1_
 
 ### Part 8.1 - Resource System; TODO
 Track resources for purchasing upgrades and units.
